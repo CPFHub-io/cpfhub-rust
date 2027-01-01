@@ -2,7 +2,7 @@
 name = "cpfhub"
 version = "1.0.0"
 edition = "2021"
-authors = ["CPFHub.io <contato@cpfhub.io>"]
+authors = ["CPFHub.io <suporte@cpfhub.io>"]
 description = "Official Rust SDK for CPFHub.io, the CPF lookup API for Brazil. Get name, gender and date of birth from any CPF."
 homepage = "https://cpfhub.io"
 repository = "https://github.com/CPFHub-io/cpfhub-rust"
